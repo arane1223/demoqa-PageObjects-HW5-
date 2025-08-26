@@ -19,8 +19,7 @@ public class RandomUtils {
     }
 
     public static String getGender() {
-        String[] genders = {"Male", "Female", "Other"};
-        return faker.options().option(genders);
+        return faker.options().option("Male", "Female", "Other");
     }
 
     public static String getNumber(){

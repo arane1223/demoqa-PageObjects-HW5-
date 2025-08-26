@@ -2,7 +2,7 @@ package utils;
 
 import java.util.*;
 
-public class SelectMultipleHobbiesAndSubjectsUtil {
+public class SelectMultipleHobbiesAndSubjectsUtils {
 
     public static String getMultiplySubjects() {
         String[] subjects = {
