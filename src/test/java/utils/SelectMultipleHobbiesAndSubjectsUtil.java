@@ -14,7 +14,7 @@ public class SelectMultipleHobbiesAndSubjectsUtil {
         return String.join(", ", list.subList(0, count));
     }
 
-    public static String getMultyplyHobbies() {
+    public static String getMultiplyHobbies() {
         String[] hobbies = {"Sports", "Reading", "Music"};
         List<String> list = new ArrayList<>(Arrays.asList(hobbies));
         Collections.shuffle(list);
