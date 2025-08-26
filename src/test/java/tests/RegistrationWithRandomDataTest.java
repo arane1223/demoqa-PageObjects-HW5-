@@ -43,7 +43,7 @@ public class RegistrationWithRandomDataTest extends TestBase {
                 .setRandomSubjects(subjects)
                 .setHobbies(hobbies)
                 .setPicture(picture)
-                .setAdress(address)
+                .setAddress(address)
                 .setStateAndCity(state,city)
                 .clickOnSubmit();
 

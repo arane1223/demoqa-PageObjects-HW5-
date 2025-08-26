@@ -28,32 +28,20 @@ public class RandomUtils {
     }
 
     public static String getSubjects() {
-        String[] subjects = {
-                "Maths","Accounting","Arts","Social Studies","Physics","Chemistry",
-                "Computer Science","Commerce","Economics","Civics","English","Hindi","Biology","History"};
-//        List<String> list = new ArrayList<>(Arrays.asList(subjects));
-//        Collections.shuffle(list);
-//        int count = new Random().nextInt(subjects.length + 1);
-//        return String.join(", ", list.subList(0, count));
-        return faker.options().option(subjects);
+        return faker.options().option("Maths","Accounting","Arts","Social Studies","Physics","Chemistry",
+                "Computer Science","Commerce","Economics","Civics","English","Hindi","Biology","History");
     }
 
     public static String getHobbies() {
-        String[] hobbies = {"Sports", "Reading", "Music"};
-//        List<String> list = new ArrayList<>(Arrays.asList(hobbies));
-//        Collections.shuffle(list);
-//        int count = new Random().nextInt(hobbies.length + 1);
-//        return String.join(", ", list.subList(0, count));
-        return faker.options().option(hobbies);
+        return faker.options().option("Sports", "Reading", "Music");
     }
 
     public static String getPicture(){
-        String[] pictures = {
+        return faker.options().option(
                 "cyberpunk_1.jpeg",
                 "cyberpunk_2.jpeg",
                 "cyberpunk_3.jpeg",
-                "cyberpunk_4.jpeg"};
-        return faker.options().option(pictures);
+                "cyberpunk_4.jpeg");
     }
 
     public static String getAddress(){
@@ -73,7 +61,5 @@ public class RandomUtils {
             case "Rajasthan" -> faker.options().option("Jaipur", "Jaiselmer");
             default -> throw new IllegalArgumentException("Unknown state: " + state);
         };
-
     }
-
 }

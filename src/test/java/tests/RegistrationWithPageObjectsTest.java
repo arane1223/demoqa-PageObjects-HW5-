@@ -23,7 +23,7 @@ public class RegistrationWithPageObjectsTest extends TestBase {
                 .setSubjects("Math")
                 .setHobbies("Sports", "Reading", "Music")
                 .setPicture("Sega.jpg")
-                .setAdress("Ekaterinberg")
+                .setAddress("Ekaterinberg")
                 .setStateAndCity("NCR","Delhi")
                 .clickOnSubmit();
 

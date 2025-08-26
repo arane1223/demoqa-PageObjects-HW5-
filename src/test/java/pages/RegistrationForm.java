@@ -114,7 +114,7 @@ public class RegistrationForm {
         return this;
     }
 
-    public RegistrationForm setAdress(String adress){
+    public RegistrationForm setAddress(String adress){
         adressInput.setValue(adress);
         return this;
     }
