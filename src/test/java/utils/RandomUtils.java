@@ -58,7 +58,7 @@ public class RandomUtils {
             case "Uttar Pradesh" -> faker.options().option("Agra", "Lucknow", "Merrut");
             case "Haryana" -> faker.options().option("Karnal", "Panipat");
             case "Rajasthan" -> faker.options().option("Jaipur", "Jaiselmer");
-            default -> throw new IllegalArgumentException("Unknown state: " + state);
+            default -> throw new IllegalArgumentException(state);
         };
     }
 }

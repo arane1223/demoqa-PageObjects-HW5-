@@ -22,7 +22,7 @@ public class RegistrationWithRandomDataTest extends TestBase {
             birthDay = randomDate.getDay(),
             birthMonth = randomDate.getMonth(),
             birthYear = randomDate.getYear(),
-            subjects =getSubjects(),
+            subjects = getSubjects(),
             hobbies = getHobbies(),
             picture = getPicture(),
             address = getAddress(),
