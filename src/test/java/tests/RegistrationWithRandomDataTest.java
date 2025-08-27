@@ -4,7 +4,6 @@ import org.junit.jupiter.api.Test;
 
 import pages.RegistrationForm;
 import pages.components.RegistrationResultsComponent;
-import utils.RandomDateGeneratorUtils;
 
 import static utils.RandomUtils.*;
 
