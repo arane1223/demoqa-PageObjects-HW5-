@@ -12,7 +12,7 @@ public class RegistrationWithRandomDataTest extends TestBase {
 
     RegistrationForm registrationPage = new RegistrationForm();
     RegistrationResultsComponent registrationResults = new RegistrationResultsComponent();
-    RandomDateGeneratorUtils randomDate = new RandomDateGeneratorUtils();
+
     String
             firstName = getFirstName(),
             lastName = getLastName(),
