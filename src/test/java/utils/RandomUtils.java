@@ -26,6 +26,28 @@ public class RandomUtils {
         return faker.number().digits(10);
     }
 
+    public static String getBirthMonth(){
+        String[] month = {"January", "February", "March", "April", "May", "June",
+                "July", "August", "September", "October", "November", "December" };
+        return faker.options().option(month);
+    }
+
+    public static String getBirthDay(String month) {
+        return switch (month) {
+            case "January", "March", "May", "July", "August", "October", "December"
+                    -> String.valueOf(faker.number().numberBetween(1,31));
+            case "April", "June", "September", "November"
+                    -> String.valueOf(faker.number().numberBetween(1,30));
+            case "February"
+                    -> String.valueOf(faker.number().numberBetween(1,28));
+            default -> throw new IllegalArgumentException(month);
+        };
+    }
+
+    public static String getBirthYear(){
+        return String.valueOf(faker.number().numberBetween(1900,2025));
+    }
+
     public static String getSubjects() {
         return faker.options().option("Maths","Accounting","Arts","Social Studies","Physics","Chemistry",
                 "Computer Science","Commerce","Economics","Civics","English","Hindi","Biology","History");

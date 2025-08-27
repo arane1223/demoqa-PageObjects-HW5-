@@ -6,9 +6,9 @@ import java.util.Locale;
 import java.util.Random;
 
 public class RandomDateGeneratorUtils {
-    String day;
-    String month;
-    String year;
+    private String day;
+    private String month;
+    private String year;
 
     public RandomDateGeneratorUtils() {
         generateRandomDate();
